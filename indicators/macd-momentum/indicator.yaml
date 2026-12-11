@@ -1,0 +1,39 @@
+name: MACD (12, 26, 9)
+version: 1.0.0
+description: Moving Average Convergence Divergence with signal line and color-coded histogram in a sub-pane.
+author: Arohi Built-in
+kind: indicator
+pane: sub
+language: js-esm-pine
+entry: index.mjs
+color: '#00f0ff'
+paramsSchema:
+  - key: fastLength
+    label: Fast Length
+    type: number
+    default: 12
+    min: 2
+    max: 100
+    step: 1
+  - key: slowLength
+    label: Slow Length
+    type: number
+    default: 26
+    min: 5
+    max: 200
+    step: 1
+  - key: signalLength
+    label: Signal Length
+    type: number
+    default: 9
+    min: 2
+    max: 100
+    step: 1
+defaultParams:
+  fastLength: 12
+  slowLength: 26
+  signalLength: 9
+tags:
+  - momentum
+  - macd
+  - histogram

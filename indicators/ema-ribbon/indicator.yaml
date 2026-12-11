@@ -1,0 +1,41 @@
+name: EMA Ribbon (20 / 50)
+version: 1.0.0
+description: Dual exponential moving average trend ribbon overlaid directly on price.
+author: Arohi Built-in
+kind: indicator
+pane: main
+language: js-esm-pine
+entry: index.mjs
+color: '#38bdf8'
+paramsSchema:
+  - key: fastLength
+    label: Fast EMA Length
+    type: number
+    default: 20
+    min: 2
+    max: 200
+    step: 1
+  - key: slowLength
+    label: Slow EMA Length
+    type: number
+    default: 50
+    min: 3
+    max: 400
+    step: 1
+  - key: fastColor
+    label: Fast Line Color
+    type: color
+    default: '#38bdf8'
+  - key: slowColor
+    label: Slow Line Color
+    type: color
+    default: '#f59e0b'
+defaultParams:
+  fastLength: 20
+  slowLength: 50
+  fastColor: '#38bdf8'
+  slowColor: '#f59e0b'
+tags:
+  - trend
+  - ema
+  - overlay

@@ -1,0 +1,44 @@
+name: RSI Oscillator (14)
+version: 1.0.0
+description: Relative Strength Index rendered in a separate sub-pane with 70/30 levels.
+author: Arohi Built-in
+kind: indicator
+pane: sub
+language: js-esm-pine
+entry: index.mjs
+color: '#c084fc'
+paramsSchema:
+  - key: length
+    label: RSI Length
+    type: number
+    default: 14
+    min: 2
+    max: 100
+    step: 1
+  - key: overbought
+    label: Overbought
+    type: number
+    default: 70
+    min: 50
+    max: 95
+    step: 1
+  - key: oversold
+    label: Oversold
+    type: number
+    default: 30
+    min: 5
+    max: 50
+    step: 1
+  - key: color
+    label: Line Color
+    type: color
+    default: '#c084fc'
+defaultParams:
+  length: 14
+  overbought: 70
+  oversold: 30
+  color: '#c084fc'
+tags:
+  - momentum
+  - rsi
+  - oscillator

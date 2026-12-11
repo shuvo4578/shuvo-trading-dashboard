@@ -1,0 +1,31 @@
+name: EMA Crossover Strategy
+version: 1.0.0
+description: Plots fast/slow EMAs and marks BUY/SELL signals on the chart when EMAs cross.
+author: Arohi Built-in
+kind: strategy
+pane: main
+language: js-esm-pine
+entry: index.mjs
+color: '#10b981'
+paramsSchema:
+  - key: fastLength
+    label: Fast EMA
+    type: number
+    default: 9
+    min: 2
+    max: 100
+    step: 1
+  - key: slowLength
+    label: Slow EMA
+    type: number
+    default: 21
+    min: 3
+    max: 300
+    step: 1
+defaultParams:
+  fastLength: 9
+  slowLength: 21
+tags:
+  - strategy
+  - ema
+  - signals

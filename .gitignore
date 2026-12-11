@@ -1,0 +1,32 @@
+# Local credentials
+.env
+.env.*
+!.env.example
+
+# Runtime / build output
+data/
+logs/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+node_modules/
+build/
+dist/
+dev-dist/
+coverage/
+.test-runtime/
+
+# Generated user-specific content and recovery history
+indicators/.backups/
+skills/.backups/
+skills/patch_history.jsonl
+public/assets/aistudio/
+*.zip
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Editor / OS
+.DS_Store

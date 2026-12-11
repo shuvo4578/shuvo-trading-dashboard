@@ -1,0 +1,6 @@
+{
+  "name": "Arohi Autonomous Trader",
+  "description": "Industrial autonomous AI trading server and Cyberpunk HUD terminal with intra-candle psychology, SMC intelligence, Hermes skills/plugins, shared memory, and Capital.com integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

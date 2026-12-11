@@ -1,0 +1,17 @@
+name: Session Killzones & Chart Overlay
+version: 1.0.0
+description: >-
+  Detects London/NY institutional killzones and provides chart_overlay annotations plus
+  transform_context session notes.
+author: Arohi System
+kind: hybrid
+entry: index.mjs
+enabled: true
+provides_hooks:
+  - transform_context
+  - chart_overlay
+provides_tools:
+  - get_current_killzone
+permissions:
+  - read_market
+  - chart_overlay

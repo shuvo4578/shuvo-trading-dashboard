@@ -1,0 +1,41 @@
+name: RSI Reversal Strategy
+version: 1.0.0
+description: >-
+  Sub-pane RSI with BUY signals when reclaiming above oversold and SELL signals when rejecting below
+  overbought.
+author: Arohi Built-in
+kind: strategy
+pane: sub
+language: js-esm-pine
+entry: index.mjs
+color: '#2dd4bf'
+paramsSchema:
+  - key: length
+    label: RSI Length
+    type: number
+    default: 14
+    min: 2
+    max: 100
+    step: 1
+  - key: overbought
+    label: Overbought
+    type: number
+    default: 70
+    min: 55
+    max: 95
+    step: 1
+  - key: oversold
+    label: Oversold
+    type: number
+    default: 30
+    min: 5
+    max: 45
+    step: 1
+defaultParams:
+  length: 14
+  overbought: 70
+  oversold: 30
+tags:
+  - strategy
+  - rsi
+  - reversal

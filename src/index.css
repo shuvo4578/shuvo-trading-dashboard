@@ -1,0 +1,149 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="cyan_neon"] {
+  --bg-canvas: #060b14;
+  --bg-surface: rgba(13, 21, 36, 0.88);
+  --bg-surface-solid: #0d1524;
+  --bg-elevated: rgba(19, 30, 50, 0.94);
+  --border-hud: rgba(0, 240, 255, 0.24);
+  --border-subtle: rgba(148, 163, 184, 0.14);
+  --accent: #00f0ff;
+  --accent-soft: rgba(0, 240, 255, 0.14);
+  --accent-text: #041018;
+  --text-primary: #e6f1ff;
+  --text-muted: #8ca3bd;
+  --bull: #10b981;
+  --bear: #ef4444;
+  --warn: #f59e0b;
+}
+
+[data-theme="emerald_matrix"] {
+  --bg-canvas: #050d0a;
+  --bg-surface: rgba(10, 24, 18, 0.88);
+  --bg-surface-solid: #0a1812;
+  --bg-elevated: rgba(15, 36, 27, 0.94);
+  --border-hud: rgba(16, 245, 160, 0.25);
+  --border-subtle: rgba(148, 163, 184, 0.14);
+  --accent: #10f5a0;
+  --accent-soft: rgba(16, 245, 160, 0.14);
+  --accent-text: #03150e;
+  --text-primary: #e6fff5;
+  --text-muted: #84b39f;
+  --bull: #22c55e;
+  --bear: #f43f5e;
+  --warn: #f59e0b;
+}
+
+[data-theme="violet_nebula"] {
+  --bg-canvas: #0a0714;
+  --bg-surface: rgba(20, 14, 38, 0.88);
+  --bg-surface-solid: #140e26;
+  --bg-elevated: rgba(31, 22, 56, 0.94);
+  --border-hud: rgba(232, 121, 249, 0.26);
+  --border-subtle: rgba(167, 139, 250, 0.16);
+  --accent: #e879f9;
+  --accent-soft: rgba(232, 121, 249, 0.14);
+  --accent-text: #1b0521;
+  --text-primary: #f5ecff;
+  --text-muted: #a695c7;
+  --bull: #34d399;
+  --bear: #fb7185;
+  --warn: #fbbf24;
+}
+
+[data-theme="solar_crimson"] {
+  --bg-canvas: #0f0907;
+  --bg-surface: rgba(28, 16, 13, 0.88);
+  --bg-surface-solid: #1c100d;
+  --bg-elevated: rgba(41, 23, 19, 0.94);
+  --border-hud: rgba(245, 158, 11, 0.28);
+  --border-subtle: rgba(251, 191, 36, 0.14);
+  --accent: #f59e0b;
+  --accent-soft: rgba(245, 158, 11, 0.15);
+  --accent-text: #1c0f02;
+  --text-primary: #fff4e6;
+  --text-muted: #c29e88;
+  --bull: #22c55e;
+  --bear: #ef4444;
+  --warn: #fbbf24;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    letter-spacing: 0.01em;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-display {
+  font-family: 'Syne', system-ui, sans-serif;
+}
+
+.font-mono-num {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Arohi Cut-Corner HUD Geometry */
+.hud-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-hud);
+  backdrop-filter: blur(12px);
+  clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+}
+
+.hud-panel-flat {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  backdrop-filter: blur(12px);
+}
+
+.hud-btn-primary {
+  background: var(--accent);
+  color: var(--accent-text);
+  font-weight: 600;
+  clip-path: polygon(7px 0, 100% 0, 100% calc(100% - 7px), calc(100% - 7px) 100%, 0 100%, 0 7px);
+  transition: opacity 150ms cubic-bezier(0.16, 1, 0.3, 1), transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hud-btn-primary:hover {
+  opacity: 0.92;
+}
+
+.hud-btn-primary:active {
+  transform: scale(0.98);
+}
+
+.hud-btn-ghost {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+  transition: border-color 150ms ease, background-color 150ms ease;
+}
+
+.hud-btn-ghost:hover {
+  border-color: var(--border-hud);
+  background: var(--accent-soft);
+}
+
+/* Subtle custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.25);
+  border-radius: 3px;
+}

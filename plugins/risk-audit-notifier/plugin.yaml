@@ -1,0 +1,14 @@
+name: Trade Lifecycle Audit Logger
+version: 1.0.0
+description: Records structured open/close audit events in private plugin data/ storage.
+author: Arohi System
+kind: observer
+entry: index.mjs
+enabled: true
+provides_hooks:
+  - on_trade_open
+  - on_trade_close
+provides_tools:
+  - get_plugin_audit_count
+permissions:
+  - notify
